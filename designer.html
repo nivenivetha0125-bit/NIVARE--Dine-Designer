@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Studio | Dine Designer</title>
+    <link rel="stylesheet" href="CSS/designer.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">DINE<span>.</span>DESIGNER</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Food Universe</a>
+        <a href="designer.html" class="active">Create Meal</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="rewards.html">Rewards</a>
+    </nav>
+</header>
+
+<main class="studio">
+
+    <section class="heading">
+        <p>✦ YOUR KITCHEN. YOUR RULES. ✦</p>
+        <h1>Design Your <span>Dream Meal</span></h1>
+        <p>Customize every bite and create something delicious.</p>
+    </section>
+
+    <section class="builder">
+
+        <div class="preview">
+            <div class="preview-tag">YOUR FOOD CREATION</div>
+            <img id="foodImage"
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+            alt="Selected food">
+
+            <div class="preview-bottom">
+                <span id="foodName">Burger</span>
+                <span>✦ CUSTOM MADE</span>
+            </div>
+        </div>
+
+        <div class="custom-panel">
+
+            <h2>Build Your Meal</h2>
+            <p class="subtext">Choose your favourite additions</p>
+
+            <div class="choice-group">
+                <h3>01. Select Your Base</h3>
+
+                <select id="baseFood">
+                    <option value="Burger">Burger – ₹149</option>
+                    <option value="Pizza">Pizza – ₹249</option>
+                    <option value="Biryani">Biryani – ₹199</option>
+                    <option value="French Fries">French Fries – ₹99</option>
+                    <option value="Healthy bowl">Healthy Bowl – ₹129</option>
+                    <option value="Noodles">Noodles – ₹119</option>
+                    <option value="Momos">Momos – ₹99</option>
+                    <option value="Ice Cream">Ice Cream – ₹69</option>
+                </select>
+            </div>
+
+            <div class="choice-group">
+                <h3>02. Add Your Toppings</h3>
+                <label>
+                    <input type="checkbox" class="extra" value="50">
+                    unlimited <span>+₹100</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="extra" value="30">
+                    Extra Cheese <span>+₹30</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="extra" value="25">
+                    Mushroom <span>+₹25</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="extra" value="20">
+                    Jalapenos <span>+₹20</span>
+                </label>
+
+                <label>
+                    <input type="checkbox" class="extra" value="35">
+                    Paneer <span>+₹35</span>
+                </label>
+            </div>
+
+            <div class="choice-group">
+                <h3>03. Choose Your Sauce</h3>
+
+                <select id="sauce">
+                    <option value="0">Classic Sauce – Free</option>
+                    <option value="15">Cheese Sauce – ₹15</option>
+                    <option value="20">Spicy Mayo – ₹20</option>
+                    <option value="25">Peri Peri – ₹25</option>
+                </select>
+            </div>
+
+            <div class="price-box">
+                <span>Your Total</span>
+                <h2 id="totalPrice">₹149</h2>
+            </div>
+
+            <button id="addToCart">ADD TO MY FEAST 🛒</button>
+
+            <p class="freebie">🎁 Eligible orders get a complimentary ice cream!</p>
+
+        </div>
+    </section>
+
+    <div class="next-step">
+        <a href="nutrition.html">Explore Nutrition →</a>
+    </div>
+
+</main>
+
+<script src="JS/designer.js"></script>
+</body>
+</html>

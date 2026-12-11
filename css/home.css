@@ -1,0 +1,792 @@
+
+/* =====================================
+   NIVARÉ - COMPLETE WEBSITE CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #03091d;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 940px;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 5% 10%, #43135d 0%, transparent 38%),
+        radial-gradient(ellipse at 95% 85%, #064c68 0%, transparent 42%),
+        radial-gradient(ellipse at 55% 50%, #101039 0%, transparent 60%),
+        #03091d;
+
+    border: 1px solid rgba(255, 202, 93, 0.35);
+}
+
+/* =====================================
+   LOGO
+===================================== */
+
+.brand {
+    position: absolute;
+    top: 45px;
+    left: 6%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 5;
+    color: #ffd477;
+}
+
+.logo-circle {
+    width: 78px;
+    height: 78px;
+    border: 2px solid #eebd5e;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    box-shadow: 0 0 20px #eebd5e55;
+}
+
+.logo img {
+    width: 900px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 0 15px rgba(255, 190, 70, 0.3));
+}
+/* =====================================
+   LEFT INTRO CONTENT
+===================================== */
+
+.intro {
+    position: absolute;
+    left: 5.5%;
+    top: 27%;
+    width: 43%;
+    z-index: 3;
+}
+
+.welcome {
+    color: #f6ca71;
+    font-size: 15px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 4.2vw, 70px);
+    font-weight: 500;
+    white-space: nowrap;
+    line-height: 1.05;
+}
+
+.intro h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #ffc65c;
+    font-size: clamp(60px, 6vw, 100px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 10px 0 30px;
+    white-space: nowrap;
+}
+
+.description {
+    max-width: 650px;
+    font-size: 17px;
+    line-height: 2;
+    color: #e3e1ed;
+    margin-bottom: 35px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.buttons a {
+    text-decoration: none;
+    padding: 17px 28px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.explore {
+    color: #21142b;
+    background: linear-gradient(110deg, #ffd36f, #ff9f25);
+    box-shadow: 0 0 25px #f5a52b55;
+}
+
+.create {
+    color: #ffcf70;
+    border: 1.5px solid #e9bd69;
+    background: #070d25aa;
+}
+
+.buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 28px #ffca6755;
+}
+
+/* =====================================
+   STATS
+===================================== */
+
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stats strong {
+    font-family: 'Cormorant Garamond', serif;
+    color: #ffca69;
+    font-size: 39px;
+}
+
+.stats span {
+    font-size: 15px;
+    color: #e7e3ed;
+}
+
+.divider {
+    width: 2px;
+    height: 65px;
+    background: #d9ad5b;
+}
+
+/* =====================================
+   FOOD SECTION - 6 FOOD IMAGES
+===================================== */
+
+.burger-section {
+    position: absolute;
+    right: 2%;
+    top: 16%;
+    width: 52%;
+    height: 83%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+.burger-section img {
+    width: 700px;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+/* FOOD GLOW */
+
+.burger-glow {
+    position: absolute;
+    width: 540px;
+    height: 540px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        #d18a2d55 0%,
+        #6e268855 35%,
+        transparent 70%
+    );
+
+    filter: blur(35px);
+}
+
+/* FOOD GRID */
+
+.food-grid {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 20px;
+}
+
+/* FOOD CARD */
+
+.food-card {
+    position: relative;
+    overflow: hidden;
+
+    padding: 10px;
+
+    border-radius: 20px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 215, 120, 0.4);
+
+    box-shadow: 0 8px 25px #0007;
+
+    transition: 0.4s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #ffd477;
+    box-shadow: 0 12px 30px #eebd5e44;
+}
+
+.food-card img {
+    display: block;
+
+    width: 100%;
+    height: 155px;
+
+    object-fit: cover;
+    border-radius: 14px;
+
+    transition: 0.5s ease;
+}
+
+.food-card:hover img {
+    transform: scale(1.08);
+}
+
+.food-card h3 {
+    color: #ffd477;
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 23px;
+    font-weight: 600;
+
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   SIGNATURE DISHES HEADING
+===================================== */
+
+.special-heading {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+    text-align: center;
+
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.special-heading p {
+    color: #e6b85c;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.special-heading h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    color: #fff;
+    font-size: clamp(30px, 3.5vw, 48px);
+
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    text-shadow: 0 0 20px #e6b85c55;
+}
+
+.special-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    color: #e6b85c;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 400;
+
+    margin-top: 8px;
+}
+
+/* =====================================
+   DECORATIVE STARS
+===================================== */
+
+.floating-star {
+    position: absolute;
+    color: #ffd477;
+    font-size: 30px;
+    text-shadow: 0 0 15px #ffb83b;
+    animation: starGlow 3s ease-in-out infinite;
+}
+
+.star1 {
+    top: 20%;
+    left: 8%;
+}
+
+.star2 {
+    top: 48%;
+    right: 3%;
+}
+
+.star3 {
+    bottom: 25%;
+    left: 17%;
+}
+
+@keyframes starGlow {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* =====================================
+   FEATHERS
+===================================== */
+
+.feather {
+    position: absolute;
+    z-index: 1;
+    font-size: 65px;
+    opacity: 0.8;
+
+    filter: drop-shadow(0 0 12px #ffb85b);
+
+    pointer-events: none;
+    animation: featherFloat 6s ease-in-out infinite;
+}
+
+.feather1 {
+    top: 3%;
+    left: 2%;
+    transform: rotate(-35deg);
+}
+
+.feather2 {
+    top: 5%;
+    left: 58%;
+    animation-delay: 1s;
+}
+
+.feather3 {
+    top: 8%;
+    right: 2%;
+    animation-delay: 2s;
+}
+
+.feather4 {
+    bottom: 3%;
+    left: 2%;
+    animation-delay: 1.5s;
+}
+
+.feather5 {
+    bottom: 5%;
+    left: 47%;
+    animation-delay: 2.5s;
+}
+
+.feather6 {
+    bottom: 3%;
+    right: 3%;
+    animation-delay: 3s;
+}
+
+@keyframes featherFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -18px;
+    }
+}
+
+/* =====================================
+   BOTTOM TEXT
+===================================== */
+
+.bottom-text {
+    position: absolute;
+    bottom: 70px;
+    left: 23%;
+    transform: translateX(-50%);
+
+    color: #d9b86e;
+    font-size: 15px;
+    letter-spacing: 4px;
+    white-space: nowrap;
+    z-index: 5;
+}
+
+/* =====================================
+   RESPONSIVE - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 1500px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .brand {
+        top: 30px;
+        left: 5%;
+    }
+
+    .logo-circle {
+        width: 58px;
+        height: 58px;
+        font-size: 42px;
+    }
+
+    .logo-text h1 {
+        font-size: 45px;
+        letter-spacing: 7px;
+    }
+
+    .logo-text p {
+        font-size: 10px;
+    }
+
+    .intro {
+        position: relative;
+        top: auto;
+        left: auto;
+
+        width: 86%;
+        margin: 160px auto 40px;
+    }
+
+    .intro h2,
+    .intro h3 {
+        white-space: normal;
+    }
+
+    .intro h2 {
+        font-size: 45px;
+    }
+
+    .intro h3 {
+        font-size: 65px;
+    }
+
+    .burger-section {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: 92%;
+        height: auto;
+
+        margin: 30px auto 70px;
+    }
+
+    .food-grid {
+        gap: 16px;
+        padding: 10px;
+    }
+
+    .food-card img {
+        height: 150px;
+    }
+
+    .special-heading {
+        margin-top: 15px;
+    }
+
+    .bottom-text {
+        bottom: 8px;
+        font-size: 9px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE - MOBILE
+===================================== */
+
+@media (max-width: 500px) {
+
+    .hero {
+        min-height: 1800px;
+    }
+
+    .brand {
+        top: 25px;
+        left: 5%;
+        gap: 5px;
+    }
+
+    .logo-circle {
+        width: 60px;
+        height: 48px;
+        font-size: 35px;
+    }
+
+    .logo-text h1 {
+        font-size: 34px;
+        letter-spacing: 5px;
+    }
+
+    .logo-text p {
+        font-size: 8px;
+        letter-spacing: 3px;
+        margin-top: 7px;
+    }
+
+    .intro {
+        margin-top: 100px;
+        margin-bottom: 30px;
+    }
+
+    .welcome {
+        font-size: 11px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+
+    .intro h2 {
+        font-size: 36px;
+    }
+
+    .intro h3 {
+        font-size: 53px;
+        margin-bottom: 20px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .buttons {
+        gap: 12px;
+    }
+
+    .buttons a {
+        padding: 13px 17px;
+        font-size: 12px;
+    }
+
+    .stats {
+        gap: 18px;
+        margin-top: 35px;
+    }
+
+    .stats strong {
+        font-size: 30px;
+    }
+
+    .stats span {
+        font-size: 11px;
+    }
+
+    .divider {
+        height: 45px;
+    }
+
+    .burger-section {
+        width: 94%;
+        margin-top: 20px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+        padding: 5px;
+    }
+
+    .food-card {
+        padding: 7px;
+        border-radius: 15px;
+    }
+
+    .food-card img {
+        height: 125px;
+        border-radius: 10px;
+    }
+
+    .food-card h3 {
+        font-size: 19px;
+        margin-top: 8px;
+    }
+
+    .special-heading {
+        margin-top: 20px;
+    }
+
+    .special-heading p {
+        font-size: 50px;
+        letter-spacing: 3px;
+    }
+
+    .special-heading h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .special-heading h2 {
+        font-size: 21px;
+    }
+
+    .feather {
+        font-size: 40px;
+    }
+
+    .floating-star {
+        font-size: 22px;
+    }
+
+    .bottom-text {
+        font-size: 7px;
+        letter-spacing: 2px;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* NIVARE GOLD PREMIUM LOGO */
+
+.brand-logo {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 18px !important;
+    width: max-content !important;
+    max-width: 100%;
+}
+
+.brand-circle {
+    width: 80px !important;
+    height: 82px !important;
+    min-width: 82px;
+    border: 2px solid #FFD16D;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #48204e, #12091f);
+    box-shadow:
+        0 0 12px #FFD16D,
+        0 0 30px #d99b3b70;
+}
+
+/* NIVARE CHEF LOGO */
+
+.brand-circle {
+    width: 110px !important;
+    height: 110px !important;
+    min-width: 110px;
+    border: 3px solid #FFD16D;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: radial-gradient(
+        circle,
+        #48204e,
+        #12091f
+    );
+
+    box-shadow:
+        0 0 12px #FFD16D,
+        0 0 30px #d99b3b80;
+}
+
+.brand-icon {
+    width: 78px;
+    height: 78px;
+    filter: drop-shadow(0 0 5px #FFD16D);
+}
+
+
+.brand-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.brand-details h1 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 100px !important;
+    font-weight: 900 !important;
+    letter-spacing: 3px;
+    line-height: 1.05;
+    color: #FFD16D !important;
+    text-shadow:
+        0 0 10px #FFD16D,
+        0 0 25px #e6a83c80;
+}
+
+.brand-details p {
+    font-size: 20px !important;
+    letter-spacing: 3px;
+    color: #FFE1A0 !important;
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.brand-details p span {
+    color: #ff6565;
+}
+
+@media (max-width: 600px) {
+    .brand-circle {
+        width: 80px !important;
+        height: 60px !important;
+        min-width: 60px;
+    }
+
+    .brand-circle span {
+        font-size: 80px !important;
+    }
+
+    .brand-details h1 {
+        font-size: 38px !important;
+    }
+}

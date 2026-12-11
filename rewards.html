@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DINE DESIGNER | Royal Rewards</title>
+    <link rel="stylesheet" href="CSS/rewards.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="feather-field" aria-hidden="true">
+        <span>🪶</span><span>🪶</span><span>🪶</span>
+        <span>🪶</span><span>🪶</span><span>🪶</span>
+        <span>🪶</span><span>🪶</span><span>🪶</span>
+        <span>✦</span><span>✧</span><span>✦</span>
+    </div>
+
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">✧</span>
+            DINE <span>DESIGNER</span>
+        </a>
+        <div class="nav-center">THE ROYAL REWARDS EXPERIENCE</div>
+        <a href="index.html" class="back-link">⌂ Home</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">✦ AN EXPERIENCE BEYOND DINING ✦</p>
+            <h1>Your Feast,<br><span>Your Fortune.</span></h1>
+            <p class="hero-copy">
+                A little celebration for choosing us.
+                Discover your gifts and enjoy your royal moment.
+            </p>
+            <div class="hero-ornament"><span></span> ✧ <span></span></div>
+        </section>
+
+        <!-- ORDER -->
+        <section class="stage order-stage" id="orderStage">
+            <div class="stage-heading">
+                <span class="stage-index">01</span>
+                <div>
+                    <p class="eyebrow">YOUR ORDER</p>
+                    <h2>The Royal Bill</h2>
+                </div>
+            </div>
+
+            <div class="order-panel">
+                <div>
+                    <p class="mini-label">TOTAL AMOUNT TO PAY</p>
+                    <div class="amount" id="orderTotal">₹0.00</div>
+                    <p class="muted">Your delicious order is ready for checkout.</p>
+                </div>
+                <div class="order-seal">
+                    <span>✦</span>
+                    <small>ROYAL<br>ORDER</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPIN -->
+        <section class="stage spin-stage" id="spinStage">
+            <div class="stage-heading">
+                <span class="stage-index">02</span>
+                <div>
+                    <p class="eyebrow">A COMPLIMENT FROM US</p>
+                    <h2>Spin of Fortune</h2>
+                </div>
+            </div>
+
+            <div class="spin-panel">
+                <div class="wheel-column">
+                    <div class="wheel-caption">✧ YOUR LUCKY WHEEL ✧</div>
+                    <div class="wheel-shell">
+                        <div class="wheel-pointer">▼</div>
+                        <div class="wheel" id="spinWheel">
+                            <div class="wheel-label label-1">ICE CREAM</div>
+                            <div class="wheel-label label-2">MOCKTAIL</div>
+                            <div class="wheel-label label-3">DESSERT</div>
+                            <div class="wheel-label label-4">10% OFF</div>
+                            <div class="wheel-label label-5">FRIES</div>
+                            <div class="wheel-label label-6">SURPRISE</div>
+                            <div class="wheel-label label-7">CUPCAKE</div>
+                            <div class="wheel-label label-8">GIFT</div>
+                            <div class="wheel-hub">✦</div>
+                        </div>
+                    </div>
+                    <p class="wheel-footnote">YOUR COMPLIMENTARY SPIN</p>
+                </div>
+
+                <div class="spin-message">
+                    <p class="eyebrow">A GIFT, JUST FOR YOU</p>
+                    <h3>Let the magic<br>begin.</h3>
+                    <p class="muted">
+                        Your complimentary spin is starting.
+                        Sit back and discover your surprise.
+                    </p>
+                    <div class="spin-status" id="spinStatus">
+                        Preparing your lucky moment...
+                    </div>
+                    <div class="gift-result" id="giftResult">
+                        <span class="gift-star">✧</span>
+                        <small>YOU HAVE WON</small>
+                        <strong id="giftName">Your gift is waiting...</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAYMENT -->
+        <section class="stage payment-stage" id="paymentStage">
+            <div class="stage-heading">
+                <span class="stage-index">03</span>
+                <div>
+                    <p class="eyebrow">YOUR CHECKOUT</p>
+                    <h2>Choose Payment</h2>
+                </div>
+            </div>
+
+            <div class="payment-panel">
+                <p class="mini-label">AMOUNT PAYABLE</p>
+                <div class="payment-amount" id="paymentTotal">₹0.00</div>
+                <p class="muted">Select your preferred payment method.</p>
+
+                <div class="payment-options">
+                    <button class="payment-option" id="cashButton" type="button">
+                        <span class="pay-symbol">₹</span>
+                        <strong>Cash</strong>
+                        <small>Pay at the counter</small>
+                    </button>
+
+                    <button class="payment-option" id="qrButton" type="button">
+                        <span class="pay-symbol">▦</span>
+                        <strong>QR Scan</strong>
+                        <small>Scan to pay</small>
+                    </button>
+                </div>
+
+                <div class="qr-area" id="qrArea">
+                    <p class="mini-label">SCAN THE DEMO QR</p>
+                    <div class="dummy-qr">
+                        <span>DEMO</span>
+                    </div>
+                    <small>Demo QR only – no real transaction</small>
+                    <p class="qr-processing" id="qrProcessing">
+                        Waiting for demo payment...
+                    </p>
+                </div>
+
+                <div class="payment-wait" id="paymentWait">
+                    Your payment experience will begin here.
+                </div>
+            </div>
+        </section>
+
+        <!-- SCRATCH -->
+        <section class="stage scratch-stage" id="scratchStage">
+            <div class="stage-heading">
+                <span class="stage-index">04</span>
+                <div>
+                    <p class="eyebrow">ONE LAST SURPRISE</p>
+                    <h2>Your Mystery Treasure</h2>
+                </div>
+            </div>
+
+            <p class="scratch-intro">
+                A little golden surprise is waiting just beneath the surface.
+            </p>
+
+            <div class="scratch-wrap">
+                <div class="scratch-card">
+                    <div class="scratch-decoration decoration-left">✧</div>
+                    <div class="scratch-decoration decoration-right">✦</div>
+
+                    <div class="scratch-content">
+                        <p class="eyebrow">DINE DESIGNER PRESENTS</p>
+                        <h3>THE GOLDEN<br><span>SECRET</span></h3>
+                        <div class="hidden-gift">
+                            <span>✦</span>
+                            <strong id="scratchPrize">A Special Gift</strong>
+                            <small>YOUR REWARD IS UNLOCKED</small>
+                        </div>
+                    </div>
+
+                    <canvas id="scratchCanvas"></canvas>
+                </div>
+                <p class="scratch-hint">✧ Gently scratch the golden surface to reveal your gift ✧</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- PAYMENT SUCCESS POPUP -->
+    <div class="success-overlay" id="successPopup">
+        <div class="success-card">
+            <div class="success-check">✓</div>
+            <p class="eyebrow">PAYMENT RECEIVED</p>
+            <h2>Thank You!</h2>
+            <p>Your payment has been received successfully.</p>
+            <p class="success-subtitle">Your final surprise is arriving...</p>
+        </div>
+    </div>
+
+    <div class="celebration-layer" id="celebrationLayer"></div>
+
+    <footer>
+        <div class="footer-brand">DINE DESIGNER</div>
+        <p>Where every meal becomes a royal experience.</p>
+        <small>© 2026 DINE DESIGNER · ALL RIGHTS RESERVED</small>
+    </footer>
+
+    <script src="JS/rewards.js"></script>
+</body>
+</html>

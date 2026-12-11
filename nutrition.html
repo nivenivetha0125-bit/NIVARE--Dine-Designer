@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Nutrition Lab | Dine Designer</title>
+    <link rel="stylesheet" href="CSS/nutrition.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">DINE<span>.</span>DESIGNER</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Food Universe</a>
+        <a href="designer.html">Create Meal</a>
+        <a href="nutrition.html" class="active">Nutrition</a>
+        <a href="rewards.html">Rewards</a>
+    </nav>
+</header>
+
+<main class="nutrition-container">
+
+    <section class="hero">
+        <p>✦ EAT SMART • LIVE BETTER ✦</p>
+        <h1>Smart <span>Nutrition Lab</span></h1>
+        <p>Discover what's inside your favourite food.</p>
+    </section>
+
+    <section class="nutrition-search">
+
+        <div class="search-heading">
+            <div>
+                <h2>Explore Food Nutrition</h2>
+                <p>Choose a meal to discover its nutrition profile.</p>
+            </div>
+
+            <div class="healthy-icon">🥗</div>
+        </div>
+
+        <div class="search-box">
+            <select id="nutritionFood">
+                <option value="Burger">Burger</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Biryani">Biryani</option>
+                <option value="French Fries">French Fries</option>
+                <option value="Healthy Bowl">Healthy Bowl</option>
+            </select>
+
+            <button id="analyzeBtn">ANALYZE FOOD ✨</button>
+        </div>
+
+    </section>
+
+    <section class="nutrition-result">
+
+        <div class="result-heading">
+            <div>
+                <span class="result-label">YOUR FOOD REPORT</span>
+                <h2 id="resultFoodName">Burger Nutrition</h2>
+            </div>
+
+            <span class="report-icon">📊</span>
+        </div>
+
+        <div class="calorie-card">
+            <div>
+                <p>Estimated Energy</p>
+                <h2 id="calories">450 <small>kcal</small></h2>
+            </div>
+            <span>🔥</span>
+        </div>
+
+        <div class="nutrient-grid">
+
+            <div class="nutrient-card protein">
+                <span>💪</span>
+                <p>Protein</p>
+                <h3 id="protein">25 g</h3>
+            </div>
+
+            <div class="nutrient-card carbs">
+                <span>🌾</span>
+                <p>Carbohydrates</p>
+                <h3 id="carbs">40 g</h3>
+            </div>
+
+            <div class="nutrient-card fats">
+                <span>🥑</span>
+                <p>Fat</p>
+                <h3 id="fat">20 g</h3>
+            </div>
+
+            <div class="nutrient-card fiber">
+                <span>🥦</span>
+                <p>Fiber</p>
+                <h3 id="fiber">3 g</h3>
+            </div>
+
+        </div>
+
+        <div class="vitamin-section">
+            <h3>🌈 Vitamins & Minerals</h3>
+            <div id="vitaminDetails">
+                <span>Vitamin A</span>
+                <span>Vitamin C</span>
+                <span>Calcium</span>
+                <span>Iron</span>
+            </div>
+        </div>
+
+        <div class="suggestion-box">
+            <h3>💡 Smart Food Suggestion</h3>
+            <p id="suggestion">
+                Add a fresh salad or fruit to make your meal more balanced.
+            </p>
+        </div>
+
+        <p class="disclaimer">
+            Nutrition values are approximate estimates and vary with serving size,
+            ingredients and preparation method.
+        </p>
+
+    </section>
+
+    <div class="next-step">
+        <a href="rewards.html">Continue to My Rewards →</a>
+    </div>
+
+</main>
+
+<script src="JS/nutrition.js"></script>
+</body>
+</html>

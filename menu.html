@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Universe | Dine Designer</title>
+    <link rel="stylesheet" href="CSS/menu.css">
+</head>
+<body>
+
+    <div class="feather-container" id="featherContainer"></div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">DINE<span>.</span>DESIGNER</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Food Universe</a>
+            <a href="designer.html">Create Meal</a>
+            <a href="nutrition.html">Nutrition</a>
+            <a href="rewards.html">Rewards</a>
+        </nav>
+    </header>
+
+    <main class="universe">
+        <div class="intro">
+            <p class="eyebrow">✦ EXPLORE • DISCOVER • TASTE ✦</p>
+            <h1>Welcome to the <span>Food Universe</span></h1>
+            <p>Every flavour has a story. Find your favourite and begin your delicious journey.</p>
+        </div>
+
+        <div class="category-title">
+            <h2>HEARTY MEALS COLLECTION</h2>
+            <span>SELECT YOUR FAVOURITE</span>
+        </div>
+
+        <section class="food-grid">
+            <article class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700" alt="Pizza">
+                <div class="food-info">
+                    <span>ITALIAN SPECIAL</span>
+                    <h3>Pizza Paradise 🍕</h3>
+                    <button onclick="selectFood('Pizza')">Explore Food ↗</button>
+                </div>
+            </article>
+        <!-- Momos -->
+            <article class="food-card">
+                <img src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=700" alt="Momos">
+                <div class="food-info">
+                     <span>STEAMED & DELICIOUS</span>
+                     <h3>Momo Magic 🥟</h3>
+                     <button onclick="selectFood('Momos')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Burger">
+                <div class="food-info">
+                    <span>JUICY & DELICIOUS</span>
+                    <h3>Burger Boulevard 🍔</h3>
+                    <button onclick="selectFood('Burger')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="https://antera.com.au/assets/images/dishes/chicken_biryani.jpg" alt="Chicken Biryani">
+                <div class="food-info">
+                    <span>INDIAN SIGNATURE</span>
+                    <h3>Biryani Kingdom 🍛</h3>
+                    <button onclick="selectFood('Biryani')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700" alt="French Fries">
+                <div class="food-info">
+                    <span>CRUNCHY TREATS</span>
+                    <h3>Fries Factory 🍟</h3>
+                    <button onclick="selectFood('French Fries')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://cdn.sanity.io/images/lcslabsc/production/5f4667deba5ecb9b6b59f3356ff5f6c90184459b-5464x3902.jpg?auto=format&fit=clip&q=75&w=2048" alt="Ice Cream">
+                <div class="food-info">
+                    <span>HAPPINESS IN EVERY SCOOP</span>
+                    <h3>Ice Cream Island 🍦</h3>
+                    <button onclick="selectFood('Ice Cream')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Healthy Salad">
+                <div class="food-info">
+                    <span>FRESH & HEALTHY</span>
+                    <h3>Healthy Bowls 🥗</h3>
+                    <button onclick="selectFood('Healthy Bowl')">Explore Food ↗</button>
+                </div>
+            </article>
+
+
+            <article class="food-card">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Ce_grayscale%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/2/8/84ae7dc7-882d-437f-80dd-df6ba7e0dcdd_e5fada9e-a284-4061-bca8-3c548958df78.jpg" alt="Noodles">
+                <div class="food-info">
+                    <span>tasty and spicyy</span>
+                    <h3>Noodles 🥗</h3>
+                    <button onclick="selectFood('Noodles')">Explore Food ↗</button>
+                </div>
+            </article>
+
+            <article class="food-card">
+    <img src="https://www.akshayglobalcuisine.com/images/falooda.png" alt="Falooda">
+    <div class="food-info">
+        <span>ROYAL & REFRESHING</span>
+        <h3>Falooda Fantasy 🍨</h3>
+        <button onclick="selectFood('Falooda')">Explore Food ↗</button>
+    </div>
+</article>
+        </section>
+
+        <div class="bottom-note">
+            <span>🪶</span> Your cravings. Your choices. Your food adventure.
+            <a href="designer.html">Continue to Designer Studio →</a>
+        </div>
+    </main>
+
+    <script src="JS/menu.js"></script>
+</body>
+</html>
